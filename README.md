@@ -4,4 +4,4 @@ My hobby is Reading.
 I have finished 2 sessions.
 firstName is a string
 age is a number
-isStudent is a boolean# hw02-profile
+isStudent is a boolean
